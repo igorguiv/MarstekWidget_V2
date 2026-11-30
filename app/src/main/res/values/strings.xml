@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Marstek віджет</string>
+    <string name="desc_battery">Заряд, кВт·год, потужності мережі, батареї та резерву, час до повного заряду або на скільки вистачить</string>
+    <string name="desc_chart">Графік заряду і споживання за добу</string>
+    <string name="desc_rings">Кільця: заряд станції і час до повного заряду чи розряду</string>
+    <string name="desc_led">Кнопка: вмикає та вимикає світлодіоди на станції</string>
+</resources>
